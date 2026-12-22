@@ -1,0 +1,16 @@
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\bin\Debug\net11.0\SkyCatcher.exe
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\bin\Debug\net11.0\SkyCatcher.deps.json
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\bin\Debug\net11.0\SkyCatcher.runtimeconfig.json
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\bin\Debug\net11.0\SkyCatcher.runtimeconfig.dev.json
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\bin\Debug\net11.0\SkyCatcher.dll
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\bin\Debug\net11.0\SkyCatcher.pdb
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\obj\Debug\net11.0\SkyCatcher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\obj\Debug\net11.0\SkyCatcher.AssemblyInfoInputs.cache
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\obj\Debug\net11.0\SkyCatcher.AssemblyInfo.cs
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\obj\Debug\net11.0\SkyCatcher.csproj.CoreCompileInputs.cache
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\obj\Debug\net11.0\SkyCatcher.dll
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\obj\Debug\net11.0\refint\SkyCatcher.dll
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\obj\Debug\net11.0\SkyCatcher.pdb
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\obj\Debug\net11.0\SkyCatcher.genruntimeconfig.cache
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\obj\Debug\net11.0\ref\SkyCatcher.dll
+C:\Users\LittleLion\.gemini\antigravity\scratch\SkyCatcher\obj\Debug\net11.0\SkyCatcher.csproj.Up2Date
